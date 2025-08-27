@@ -1,0 +1,27 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: MEETUP-AUTHENTICATION
+  datasource:
+    url: jdbc:postgresql://localhost:5432/MeetUpDB
+    username: postgres
+    password: test123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+jwt:
+  access-secret-key: thisisaccesssecretkey
+  refresh-secret-key: thisisrefreshsecretkey
+  access-token-expiration-minutes: 60
+  refresh-token-expiration-days: 15
+
+
